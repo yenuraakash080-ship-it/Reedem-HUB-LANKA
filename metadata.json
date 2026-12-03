@@ -1,0 +1,6 @@
+{
+  "name": "Redeem Hub LK",
+  "description": "Sri Lanka's gaming voucher and digital gift card store with eZ Cash checkout, downloadable PNG receipts, and official Garena & Google Play redeem links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
